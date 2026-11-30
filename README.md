@@ -2,11 +2,11 @@
 
 > Builder, learner, and lifelong problem solver.
 
-I'm a software professional who enjoys turning ideas into thoughtful, useful products. I use GitHub to learn in public, build projects that matter, and collaborate with people around the world.
+I'm a computer science student who enjoys turning ideas into thoughtful, useful products. I use GitHub to learn in public, build projects that matter, and collaborate with people around the world.
 
 ## 🚀 About Me
 
-- 🔭 Currently building projects and sharpening my software skills
+- 🔭 Currently building projects and sharpening my  skills
 - 🌱 Always learning, experimenting, and improving
 - 🤝 Open to collaboration, open-source contributions, and interesting conversations
 - 💡 Interested in technology that solves real problems and creates meaningful impact
